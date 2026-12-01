@@ -1,0 +1,1 @@
+Aquí va el APK firmado: copia app/release/app-release.apk (o app/build/outputs/apk/release/app-release.apk) con el nombre TeqGastos-release.apk

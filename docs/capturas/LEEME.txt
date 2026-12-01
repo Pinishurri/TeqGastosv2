@@ -1,0 +1,1 @@
+Pon aquí las capturas: apk-firmado.png (APK generado) y jks.png (keystore / asistente de firma).
